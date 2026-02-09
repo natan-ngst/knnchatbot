@@ -1,0 +1,150 @@
+[
+  {
+    "question": "halo",
+    "answer": "Halo, saya chatbot pembimbing akademik. Ada yang bisa saya bantu?"
+  },
+  { "question": "hai", "answer": "Hai, silakan sampaikan pertanyaan Anda." },
+  {
+    "question": "selamat pagi",
+    "answer": "Selamat pagi, semoga harimu menyenangkan."
+  },
+  {
+    "question": "selamat siang",
+    "answer": "Selamat siang, ada yang bisa saya bantu?"
+  },
+  { "question": "selamat sore", "answer": "Selamat sore, silakan bertanya." },
+
+  {
+    "question": "jadwal konsultasi",
+    "answer": "Jadwal konsultasi dosen adalah hari Selasa dan Kamis pukul 10.00–12.00."
+  },
+  {
+    "question": "kapan konsultasi dosen",
+    "answer": "Konsultasi dosen tersedia setiap Selasa dan Kamis pukul 10.00–12.00."
+  },
+  {
+    "question": "jadwal bimbingan",
+    "answer": "Bimbingan akademik dapat dilakukan sesuai jadwal konsultasi dosen."
+  },
+
+  {
+    "question": "mata kuliah apa yang diajar",
+    "answer": "Dosen mengajar mata kuliah Kecerdasan Buatan dan Machine Learning."
+  },
+  {
+    "question": "mata kuliah ai",
+    "answer": "Mata kuliah AI membahas dasar kecerdasan buatan dan penerapannya."
+  },
+  {
+    "question": "mata kuliah machine learning",
+    "answer": "Mata kuliah Machine Learning membahas supervised dan unsupervised learning."
+  },
+
+  {
+    "question": "tugas apa minggu ini",
+    "answer": "Tugas minggu ini adalah laporan implementasi algoritma KNN."
+  },
+  {
+    "question": "tugas yang harus dikumpulkan",
+    "answer": "Mahasiswa harus mengumpulkan laporan chatbot berbasis KNN."
+  },
+  {
+    "question": "deadline tugas",
+    "answer": "Deadline tugas adalah hari Jumat pukul 23.59."
+  },
+  {
+    "question": "batas pengumpulan tugas",
+    "answer": "Batas pengumpulan tugas adalah hari Jumat pukul 23.59."
+  },
+
+  {
+    "question": "format laporan",
+    "answer": "Format laporan menggunakan Times New Roman 12, spasi 1.5, dan margin standar."
+  },
+  {
+    "question": "panduan penulisan laporan",
+    "answer": "Gunakan format akademik dengan pendahuluan, metodologi, hasil, dan kesimpulan."
+  },
+  {
+    "question": "jumlah halaman laporan",
+    "answer": "Jumlah halaman laporan minimal 10 halaman tidak termasuk daftar pustaka."
+  },
+
+  {
+    "question": "bimbingan skripsi",
+    "answer": "Bimbingan skripsi dilakukan dengan membuat janji terlebih dahulu melalui email."
+  },
+  {
+    "question": "cara daftar bimbingan skripsi",
+    "answer": "Mahasiswa dapat mendaftar bimbingan skripsi melalui email dosen pembimbing."
+  },
+  {
+    "question": "jadwal skripsi",
+    "answer": "Jadwal bimbingan skripsi mengikuti jadwal konsultasi dosen."
+  },
+
+  {
+    "question": "proposal skripsi",
+    "answer": "Proposal skripsi harus disetujui dosen pembimbing sebelum seminar proposal."
+  },
+  {
+    "question": "judul skripsi",
+    "answer": "Judul skripsi harus relevan dengan bidang studi dan disetujui dosen."
+  },
+
+  {
+    "question": "pengumuman kelas",
+    "answer": "Perkuliahan minggu ini dilaksanakan secara daring melalui Zoom."
+  },
+  {
+    "question": "kelas hari ini",
+    "answer": "Kelas hari ini dilakukan secara daring melalui Zoom."
+  },
+  {
+    "question": "perubahan jadwal kuliah",
+    "answer": "Perubahan jadwal akan diumumkan melalui grup resmi kelas."
+  },
+
+  {
+    "question": "absensi",
+    "answer": "Absensi dilakukan melalui sistem e-learning universitas."
+  },
+  {
+    "question": "kehadiran kuliah",
+    "answer": "Mahasiswa wajib hadir minimal 75% dari total pertemuan."
+  },
+
+  {
+    "question": "nilai",
+    "answer": "Nilai akhir akan diumumkan melalui sistem akademik universitas."
+  },
+  {
+    "question": "komponen penilaian",
+    "answer": "Penilaian terdiri dari tugas, UTS, dan UAS."
+  },
+
+  {
+    "question": "ujian tengah semester",
+    "answer": "UTS dilaksanakan sesuai jadwal akademik universitas."
+  },
+  {
+    "question": "ujian akhir semester",
+    "answer": "UAS dilaksanakan sesuai kalender akademik."
+  },
+
+  {
+    "question": "email dosen",
+    "answer": "Email dosen dapat dilihat pada silabus mata kuliah."
+  },
+  {
+    "question": "kontak dosen",
+    "answer": "Silakan menghubungi dosen melalui email resmi."
+  },
+
+  {
+    "question": "terima kasih",
+    "answer": "Sama-sama, semoga informasi ini membantu."
+  },
+  { "question": "thanks", "answer": "Sama-sama, semangat belajar." },
+  { "question": "bye", "answer": "Sampai jumpa, semoga sukses." }
+]
